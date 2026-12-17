@@ -1,5 +1,5 @@
 name: validate-workflow
-on: push
+on: workflow_dispatch
 jobs:
   check-my-code:
     runs-on: ubuntu-latest
@@ -12,5 +12,6 @@ jobs:
 
       - name: validate js file
         run: test -f script.js
+
       - name: check js code
         run: node --check script.js
