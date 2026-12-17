@@ -2,7 +2,7 @@ name: validate-workflow
 on: push
 jobs:
   check-my-code:
-    runs-on: ubntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: get repo code
         uses: actions/checkout@v4
