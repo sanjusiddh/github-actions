@@ -21,7 +21,7 @@ jobs:
         run: test -f script.js
 
   validate-code:
-    #needs: [check-my-html, check-my-js]
+    needs: [check-my-html, check-my-js]
     runs-on: ubuntu-latest
     steps:
       - name: get repo code
